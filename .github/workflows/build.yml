@@ -1,4 +1,4 @@
-name: Build MinxShop JAR
+name: Build MinxShop 26.3 JAR
 
 on:
   push:
@@ -21,5 +21,5 @@ jobs:
       - name: Upload Plugin JAR
         uses: actions/upload-artifact@v4
         with:
-          name: MinxShop-Plugin
-          path: target/MinxShop-1.0.0.jar
+          name: MinxShop-26.3
+          path: target/MinxShop-2.0.0.jar
