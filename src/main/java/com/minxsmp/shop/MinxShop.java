@@ -26,7 +26,12 @@ import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.plugin.RegisteredServiceProvider;
 import org.bukkit.plugin.java.JavaPlugin;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.UUID;
 
 public class MinxShop extends JavaPlugin implements Listener, CommandExecutor {
 
@@ -79,7 +84,6 @@ public class MinxShop extends JavaPlugin implements Listener, CommandExecutor {
         mainMenuSlotToCategory.clear();
         mainMenuIcons.clear();
 
-        // Load extra sell prices
         ConfigurationSection extraSell = getConfig().getConfigurationSection("extra-sell-prices");
         if (extraSell != null) {
             for (String matName : extraSell.getKeys(false)) {
@@ -90,7 +94,6 @@ public class MinxShop extends JavaPlugin implements Listener, CommandExecutor {
             }
         }
 
-        // Load categories and items
         ConfigurationSection catSec = getConfig().getConfigurationSection("categories");
         if (catSec == null) return;
 
@@ -108,9 +111,9 @@ public class MinxShop extends JavaPlugin implements Listener, CommandExecutor {
             mainMenuIcons.put(slot, createItem(iconMat, displayName, lore));
 
             List<ItemStack> itemList = new ArrayList<>();
-            List> itemsData = sec.getMapList("items");
+            var itemsData = sec.getMapList("items");
 
-            for (Map<?, ?> map : itemsData) {
+            for (var map : itemsData) {
                 String matStr = String.valueOf(map.get("material"));
                 Material mat = Material.matchMaterial(matStr);
                 if (mat == null) {
@@ -129,8 +132,7 @@ public class MinxShop extends JavaPlugin implements Listener, CommandExecutor {
                 ItemStack shopItem = createShopItem(mat, itemName, (long) buyPrice, sellPrice);
                 ItemMeta meta = shopItem.getItemMeta();
 
-                // Apply Enchantments if present
-                if (map.containsKey("enchants") && map.get("enchants") instanceof List<?> enchList) {
+                if (map.containsKey("enchants") && map.get("enchants") instanceof List enchList) {
                     for (Object obj : enchList) {
                         String[] parts = String.valueOf(obj).split(":");
                         if (parts.length == 2) {
@@ -142,7 +144,6 @@ public class MinxShop extends JavaPlugin implements Listener, CommandExecutor {
                     }
                 }
 
-                // Store Spawner EntityType if present
                 if (map.containsKey("spawner-type")) {
                     meta.getPersistentDataContainer().set(spawnerKey, PersistentDataType.STRING, String.valueOf(map.get("spawner-type")).toUpperCase());
                 }
@@ -185,7 +186,7 @@ public class MinxShop extends JavaPlugin implements Listener, CommandExecutor {
         ItemStack glass = createItem(Material.WHITE_STAINED_GLASS_PANE, " ", null);
         for (int i = 0; i < 36; i++) inv.setItem(i, glass);
 
-        for (Map.Entry<Integer, ItemStack> entry : mainMenuIcons.entrySet()) {
+        for (var entry : mainMenuIcons.entrySet()) {
             if (entry.getKey() >= 0 && entry.getKey() < 36) {
                 inv.setItem(entry.getKey(), entry.getValue());
             }
