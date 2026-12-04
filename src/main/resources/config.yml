@@ -1,0 +1,798 @@
+# ==========================================
+#        MINXSHOP CONFIGURATION (26.3)
+# ==========================================
+# Edit prices, add new items, or remove items anytime!
+# Use /shopreload in-game after editing.
+
+gui:
+  main-title: "&8» &6&lMINX SHOP"
+  sell-title: "&2&lSELL ITEMS (Close to Sell)"
+
+# Extra items that players can sell in /sell or /sellall even if not in shop
+extra-sell-prices:
+  WHEAT: 4.0
+  CARROT: 3.0
+  POTATO: 3.0
+  SUGAR_CANE: 5.0
+  CACTUS: 4.0
+  MELON_SLICE: 2.0
+  PUMPKIN: 6.0
+  BAMBOO: 2.0
+
+categories:
+  Wood:
+    slot: 10
+    icon: OAK_LOG
+    display-name: "&6&lWood"
+    lore:
+      - "&7All Logs, Planks & Wood items"
+    items:
+      - material: OAK_LOG
+        name: "&fOak Log"
+        buy: 10
+        sell: 4
+      - material: SPRUCE_LOG
+        name: "&fSpruce Log"
+        buy: 10
+        sell: 4
+      - material: BIRCH_LOG
+        name: "&fBirch Log"
+        buy: 10
+        sell: 4
+      - material: JUNGLE_LOG
+        name: "&fJungle Log"
+        buy: 12
+        sell: 5
+      - material: ACACIA_LOG
+        name: "&fAcacia Log"
+        buy: 12
+        sell: 5
+      - material: DARK_OAK_LOG
+        name: "&fDark Oak Log"
+        buy: 12
+        sell: 5
+      - material: MANGROVE_LOG
+        name: "&fMangrove Log"
+        buy: 15
+        sell: 6
+      - material: CHERRY_LOG
+        name: "&dCherry Log"
+        buy: 15
+        sell: 6
+      - material: CRIMSON_STEM
+        name: "&cCrimson Stem"
+        buy: 20
+        sell: 8
+      - material: WARPED_STEM
+        name: "&3Warped Stem"
+        buy: 20
+        sell: 8
+      - material: OAK_PLANKS
+        name: "&fOak Planks"
+        buy: 4
+        sell: 1
+      - material: SPRUCE_PLANKS
+        name: "&fSpruce Planks"
+        buy: 4
+        sell: 1
+      - material: BIRCH_PLANKS
+        name: "&fBirch Planks"
+        buy: 4
+        sell: 1
+      - material: DARK_OAK_PLANKS
+        name: "&fDark Oak Planks"
+        buy: 4
+        sell: 1
+      - material: CHERRY_PLANKS
+        name: "&dCherry Planks"
+        buy: 5
+        sell: 1.5
+      - material: BAMBOO_PLANKS
+        name: "&eBamboo Planks"
+        buy: 5
+        sell: 1.5
+
+  Blocks:
+    slot: 11
+    icon: GRASS_BLOCK
+    display-name: "&a&lBlocks"
+    lore:
+      - "&7Building blocks & stones"
+    items:
+      - material: COBBLESTONE
+        name: "&fCobblestone"
+        buy: 2
+        sell: 0.5
+      - material: STONE
+        name: "&fStone"
+        buy: 4
+        sell: 1
+      - material: SMOOTH_STONE
+        name: "&fSmooth Stone"
+        buy: 6
+        sell: 1.5
+      - material: STONE_BRICKS
+        name: "&fStone Bricks"
+        buy: 6
+        sell: 1.5
+      - material: MOSSY_STONE_BRICKS
+        name: "&aMossy Stone Bricks"
+        buy: 8
+        sell: 2
+      - material: DEEPSLATE
+        name: "&8Deepslate"
+        buy: 4
+        sell: 1
+      - material: COBBLED_DEEPSLATE
+        name: "&8Cobbled Deepslate"
+        buy: 3
+        sell: 0.8
+      - material: DEEPSLATE_BRICKS
+        name: "&8Deepslate Bricks"
+        buy: 8
+        sell: 2
+      - material: TUFF
+        name: "&7Tuff"
+        buy: 5
+        sell: 1
+      - material: TUFF_BRICKS
+        name: "&7Tuff Bricks"
+        buy: 8
+        sell: 2
+      - material: GRANITE
+        name: "&cGranite"
+        buy: 4
+        sell: 1
+      - material: DIORITE
+        name: "&fDiorite"
+        buy: 4
+        sell: 1
+      - material: ANDESITE
+        name: "&7Andesite"
+        buy: 4
+        sell: 1
+      - material: DIRT
+        name: "&6Dirt"
+        buy: 2
+        sell: 0.5
+      - material: GRASS_BLOCK
+        name: "&aGrass Block"
+        buy: 5
+        sell: 1.5
+      - material: MOSS_BLOCK
+        name: "&aMoss Block"
+        buy: 8
+        sell: 2
+      - material: SAND
+        name: "&eSand"
+        buy: 3
+        sell: 0.8
+      - material: RED_SAND
+        name: "&cRed Sand"
+        buy: 4
+        sell: 1
+      - material: SANDSTONE
+        name: "&eSandstone"
+        buy: 6
+        sell: 1.5
+      - material: GRAVEL
+        name: "&7Gravel"
+        buy: 3
+        sell: 0.8
+      - material: CLAY
+        name: "&7Clay Block"
+        buy: 10
+        sell: 3
+      - material: BRICKS
+        name: "&cBricks"
+        buy: 12
+        sell: 3
+      - material: TERRACOTTA
+        name: "&6Terracotta"
+        buy: 8
+        sell: 2
+      - material: GLASS
+        name: "&fGlass"
+        buy: 5
+        sell: 1
+      - material: TINTED_GLASS
+        name: "&8Tinted Glass"
+        buy: 25
+        sell: 5
+      - material: WHITE_CONCRETE
+        name: "&fWhite Concrete"
+        buy: 8
+        sell: 2
+      - material: BLACK_CONCRETE
+        name: "&8Black Concrete"
+        buy: 8
+        sell: 2
+      - material: RED_CONCRETE
+        name: "&cRed Concrete"
+        buy: 8
+        sell: 2
+      - material: LIGHT_BLUE_CONCRETE
+        name: "&bLight Blue Concrete"
+        buy: 8
+        sell: 2
+      - material: QUARTZ_BLOCK
+        name: "&fQuartz Block"
+        buy: 25
+        sell: 8
+      - material: NETHERRACK
+        name: "&cNetherrack"
+        buy: 2
+        sell: 0.5
+      - material: NETHER_BRICKS
+        name: "&4Nether Bricks"
+        buy: 10
+        sell: 2.5
+      - material: SOUL_SAND
+        name: "&8Soul Sand"
+        buy: 12
+        sell: 3
+      - material: BLACKSTONE
+        name: "&8Blackstone"
+        buy: 8
+        sell: 2
+      - material: END_STONE
+        name: "&eEnd Stone"
+        buy: 15
+        sell: 4
+      - material: PURPUR_BLOCK
+        name: "&dPurpur Block"
+        buy: 25
+        sell: 6
+      - material: PRISMARINE
+        name: "&3Prismarine"
+        buy: 20
+        sell: 5
+      - material: OBSIDIAN
+        name: "&5Obsidian"
+        buy: 100
+        sell: 30
+      - material: CRYING_OBSIDIAN
+        name: "&5Crying Obsidian"
+        buy: 250
+        sell: 75
+
+  Redstone:
+    slot: 12
+    icon: REDSTONE
+    display-name: "&c&lRedstone"
+    lore:
+      - "&7Pistons, Hoppers & Redstone"
+    items:
+      - material: REDSTONE
+        name: "&cRedstone Dust"
+        buy: 10
+        sell: 3
+      - material: REDSTONE_BLOCK
+        name: "&cRedstone Block"
+        buy: 90
+        sell: 27
+      - material: REDSTONE_TORCH
+        name: "&cRedstone Torch"
+        buy: 15
+        sell: 4
+      - material: REPEATER
+        name: "&fRepeater"
+        buy: 30
+        sell: 8
+      - material: COMPARATOR
+        name: "&fComparator"
+        buy: 40
+        sell: 10
+      - material: PISTON
+        name: "&fPiston"
+        buy: 50
+        sell: 15
+      - material: STICKY_PISTON
+        name: "&aSticky Piston"
+        buy: 80
+        sell: 25
+      - material: OBSERVER
+        name: "&fObserver"
+        buy: 60
+        sell: 18
+      - material: HOPPER
+        name: "&7Hopper"
+        buy: 150
+        sell: 45
+      - material: DROPPER
+        name: "&7Dropper"
+        buy: 30
+        sell: 8
+      - material: DISPENSER
+        name: "&7Dispenser"
+        buy: 40
+        sell: 12
+      - material: CRAFTER
+        name: "&6Crafter"
+        buy: 80
+        sell: 20
+      - material: SLIME_BLOCK
+        name: "&aSlime Block"
+        buy: 200
+        sell: 60
+      - material: HONEY_BLOCK
+        name: "&6Honey Block"
+        buy: 200
+        sell: 60
+      - material: REDSTONE_LAMP
+        name: "&eRedstone Lamp"
+        buy: 45
+        sell: 12
+      - material: TARGET
+        name: "&cTarget Block"
+        buy: 50
+        sell: 15
+      - material: DAYLIGHT_DETECTOR
+        name: "&eDaylight Detector"
+        buy: 60
+        sell: 15
+      - material: LEVER
+        name: "&7Lever"
+        buy: 5
+        sell: 1
+
+  "Ores & Blocks":
+    slot: 13
+    icon: DIAMOND_BLOCK
+    display-name: "&b&lOres & Blocks"
+    lore:
+      - "&7Iron, Diamond, Gold & Blocks"
+    items:
+      - material: COAL
+        name: "&8Coal"
+        buy: 15
+        sell: 5
+      - material: COAL_BLOCK
+        name: "&8Coal Block"
+        buy: 135
+        sell: 45
+      - material: COPPER_INGOT
+        name: "&6Copper Ingot"
+        buy: 20
+        sell: 6
+      - material: COPPER_BLOCK
+        name: "&6Copper Block"
+        buy: 180
+        sell: 54
+      - material: IRON_INGOT
+        name: "&fIron Ingot"
+        buy: 50
+        sell: 20
+      - material: IRON_BLOCK
+        name: "&fIron Block"
+        buy: 450
+        sell: 180
+      - material: GOLD_INGOT
+        name: "&6Gold Ingot"
+        buy: 80
+        sell: 35
+      - material: GOLD_BLOCK
+        name: "&6Gold Block"
+        buy: 720
+        sell: 315
+      - material: LAPIS_LAZULI
+        name: "&9Lapis Lazuli"
+        buy: 25
+        sell: 8
+      - material: LAPIS_BLOCK
+        name: "&9Lapis Block"
+        buy: 225
+        sell: 72
+      - material: DIAMOND
+        name: "&bDiamond"
+        buy: 500
+        sell: 250
+      - material: DIAMOND_BLOCK
+        name: "&bDiamond Block"
+        buy: 4500
+        sell: 2250
+      - material: EMERALD
+        name: "&aEmerald"
+        buy: 600
+        sell: 300
+      - material: EMERALD_BLOCK
+        name: "&aEmerald Block"
+        buy: 5400
+        sell: 2700
+      - material: NETHERITE_SCRAP
+        name: "&8Netherite Scrap"
+        buy: 3500
+        sell: 1200
+      - material: NETHERITE_INGOT
+        name: "&8Netherite Ingot"
+        buy: 15000
+        sell: 5000
+      - material: NETHERITE_BLOCK
+        name: "&8Netherite Block"
+        buy: 135000
+        sell: 45000
+
+  "Mob Drops":
+    slot: 14
+    icon: BLAZE_ROD
+    display-name: "&e&lMob Drops"
+    lore:
+      - "&7Mob loot (No Nether Star)"
+    items:
+      - material: ROTTEN_FLESH
+        name: "&fRotten Flesh"
+        buy: 10
+        sell: 3
+      - material: BONE
+        name: "&fBone"
+        buy: 15
+        sell: 5
+      - material: BONE_BLOCK
+        name: "&fBone Block"
+        buy: 45
+        sell: 15
+      - material: STRING
+        name: "&fString"
+        buy: 12
+        sell: 4
+      - material: SPIDER_EYE
+        name: "&cSpider Eye"
+        buy: 15
+        sell: 5
+      - material: GUNPOWDER
+        name: "&7Gunpowder"
+        buy: 25
+        sell: 10
+      - material: ENDER_PEARL
+        name: "&3Ender Pearl"
+        buy: 50
+        sell: 20
+      - material: BLAZE_ROD
+        name: "&6Blaze Rod"
+        buy: 80
+        sell: 35
+      - material: SLIME_BALL
+        name: "&aSlimeball"
+        buy: 40
+        sell: 15
+      - material: MAGMA_CREAM
+        name: "&6Magma Cream"
+        buy: 45
+        sell: 18
+      - material: GHAST_TEAR
+        name: "&fGhast Tear"
+        buy: 150
+        sell: 60
+      - material: PHANTOM_MEMBRANE
+        name: "&7Phantom Membrane"
+        buy: 100
+        sell: 40
+      - material: LEATHER
+        name: "&6Leather"
+        buy: 20
+        sell: 7
+      - material: FEATHER
+        name: "&fFeather"
+        buy: 10
+        sell: 3
+      - material: BREEZE_ROD
+        name: "&bBreeze Rod"
+        buy: 120
+        sell: 45
+
+  Decoration:
+    slot: 15
+    icon: LANTERN
+    display-name: "&d&lDecoration"
+    lore:
+      - "&7Lanterns, Wool & Decor"
+    items:
+      - material: LANTERN
+        name: "&6Lantern"
+        buy: 20
+        sell: 5
+      - material: SOUL_LANTERN
+        name: "&bSoul Lantern"
+        buy: 25
+        sell: 6
+      - material: SEA_LANTERN
+        name: "&bSea Lantern"
+        buy: 50
+        sell: 15
+      - material: GLOWSTONE
+        name: "&eGlowstone"
+        buy: 30
+        sell: 10
+      - material: SHROOMLIGHT
+        name: "&6Shroomlight"
+        buy: 40
+        sell: 12
+      - material: END_ROD
+        name: "&fEnd Rod"
+        buy: 60
+        sell: 15
+      - material: BOOKSHELF
+        name: "&6Bookshelf"
+        buy: 40
+        sell: 10
+      - material: WHITE_WOOL
+        name: "&fWhite Wool"
+        buy: 10
+        sell: 3
+      - material: RED_WOOL
+        name: "&cRed Wool"
+        buy: 12
+        sell: 3
+      - material: BLUE_WOOL
+        name: "&9Blue Wool"
+        buy: 12
+        sell: 3
+      - material: BLACK_WOOL
+        name: "&8Black Wool"
+        buy: 12
+        sell: 3
+      - material: PAINTING
+        name: "&ePainting"
+        buy: 15
+        sell: 4
+      - material: ITEM_FRAME
+        name: "&6Item Frame"
+        buy: 15
+        sell: 4
+      - material: GLOW_ITEM_FRAME
+        name: "&bGlow Item Frame"
+        buy: 30
+        sell: 8
+      - material: FLOWER_POT
+        name: "&cFlower Pot"
+        buy: 10
+        sell: 2
+      - material: CANDLE
+        name: "&fCandle"
+        buy: 12
+        sell: 3
+
+  Food:
+    slot: 16
+    icon: GOLDEN_APPLE
+    display-name: "&6&lFood"
+    lore:
+      - "&7Golden Apples, Steak & Food"
+    items:
+      - material: COOKED_BEEF
+        name: "&6Steak"
+        buy: 12
+        sell: 4
+      - material: COOKED_PORKCHOP
+        name: "&dCooked Porkchop"
+        buy: 12
+        sell: 4
+      - material: COOKED_CHICKEN
+        name: "&fCooked Chicken"
+        buy: 10
+        sell: 3
+      - material: GOLDEN_CARROT
+        name: "&eGolden Carrot"
+        buy: 30
+        sell: 10
+      - material: GOLDEN_APPLE
+        name: "&6Golden Apple"
+        buy: 250
+        sell: 80
+      - material: BREAD
+        name: "&fBread"
+        buy: 8
+        sell: 2
+      - material: BAKED_POTATO
+        name: "&eBaked Potato"
+        buy: 6
+        sell: 2
+      - material: CAKE
+        name: "&fCake"
+        buy: 50
+        sell: 15
+
+  "PvP & Stuff":
+    slot: 21
+    icon: NETHERITE_SWORD
+    display-name: "&4&lPvP & Stuff"
+    lore:
+      - "&7Prot 4 Armor, Mace, Elytra, Totems"
+    items:
+      - material: DIAMOND_HELMET
+        name: "&bPvP Helmet"
+        buy: 5000
+        sell: 0
+        enchants:
+          - "PROTECTION:4"
+          - "UNBREAKING:3"
+          - "MENDING:1"
+      - material: DIAMOND_CHESTPLATE
+        name: "&bPvP Chestplate"
+        buy: 8000
+        sell: 0
+        enchants:
+          - "PROTECTION:4"
+          - "UNBREAKING:3"
+          - "MENDING:1"
+      - material: DIAMOND_LEGGINGS
+        name: "&bPvP Leggings"
+        buy: 7000
+        sell: 0
+        enchants:
+          - "PROTECTION:4"
+          - "UNBREAKING:3"
+          - "MENDING:1"
+      - material: DIAMOND_BOOTS
+        name: "&bPvP Boots"
+        buy: 5000
+        sell: 0
+        enchants:
+          - "PROTECTION:4"
+          - "UNBREAKING:3"
+          - "MENDING:1"
+      - material: DIAMOND_SWORD
+        name: "&bPvP Sword"
+        buy: 6000
+        sell: 0
+        enchants:
+          - "SHARPNESS:4"
+          - "LOOTING:2"
+          - "UNBREAKING:3"
+          - "MENDING:1"
+      - material: TOTEM_OF_UNDYING
+        name: "&eTotem of Undying"
+        buy: 100000
+        sell: 0
+      - material: MACE
+        name: "&6Heavy Mace"
+        buy: 10000000
+        sell: 0
+      - material: ELYTRA
+        name: "&dWings Elytra"
+        buy: 10000000
+        sell: 0
+      - material: END_CRYSTAL
+        name: "&dEnd Crystal"
+        buy: 5000
+        sell: 1000
+      - material: RESPAWN_ANCHOR
+        name: "&5Respawn Anchor"
+        buy: 8000
+        sell: 2000
+      - material: COBWEB
+        name: "&fCobweb"
+        buy: 300
+        sell: 50
+      - material: FIREWORK_ROCKET
+        name: "&cFirework Rocket"
+        buy: 50
+        sell: 10
+
+  Miscellaneous:
+    slot: 23
+    icon: ENDER_CHEST
+    display-name: "&3&lMiscellaneous"
+    lore:
+      - "&7Ender Chest, Buckets, Ice & Special items"
+    items:
+      - material: ENDER_CHEST
+        name: "&5Ender Chest"
+        buy: 1000
+        sell: 250
+      - material: SHULKER_BOX
+        name: "&dShulker Box"
+        buy: 25000
+        sell: 8000
+      - material: WATER_BUCKET
+        name: "&bWater Bucket"
+        buy: 100
+        sell: 25
+      - material: LAVA_BUCKET
+        name: "&6Lava Bucket"
+        buy: 200
+        sell: 50
+      - material: POWDER_SNOW_BUCKET
+        name: "&fPowder Snow (Ice) Bucket"
+        buy: 250
+        sell: 60
+      - material: MILK_BUCKET
+        name: "&fMilk Bucket"
+        buy: 120
+        sell: 30
+      - material: POTION
+        name: "&bWater Bottle"
+        buy: 50
+        sell: 10
+      - material: ICE
+        name: "&bIce"
+        buy: 30
+        sell: 8
+      - material: PACKED_ICE
+        name: "&bPacked Ice"
+        buy: 80
+        sell: 20
+      - material: BLUE_ICE
+        name: "&3Blue Ice"
+        buy: 150
+        sell: 40
+      - material: EXPERIENCE_BOTTLE
+        name: "&aXP Bottle"
+        buy: 100
+        sell: 30
+      - material: NAME_TAG
+        name: "&eName Tag"
+        buy: 500
+        sell: 150
+      - material: SADDLE
+        name: "&6Saddle"
+        buy: 400
+        sell: 100
+      - material: LEAD
+        name: "&eLead"
+        buy: 150
+        sell: 40
+      - material: ANVIL
+        name: "&7Anvil"
+        buy: 800
+        sell: 200
+      - material: ENCHANTING_TABLE
+        name: "&5Enchanting Table"
+        buy: 2500
+        sell: 600
+      - material: BEACON
+        name: "&bBeacon"
+        buy: 50000
+        sell: 15000
+      - material: WIND_CHARGE
+        name: "&bWind Charge"
+        buy: 250
+        sell: 60
+
+  Spawners:
+    slot: 31
+    icon: SPAWNER
+    display-name: "&5&lSpawners"
+    lore:
+      - "&7All Spawners ($1,000,000 each)"
+    items:
+      - material: SPAWNER
+        name: "&aZombie Spawner"
+        spawner-type: ZOMBIE
+        buy: 1000000
+        sell: 0
+      - material: SPAWNER
+        name: "&fSkeleton Spawner"
+        spawner-type: SKELETON
+        buy: 1000000
+        sell: 0
+      - material: SPAWNER
+        name: "&cSpider Spawner"
+        spawner-type: SPIDER
+        buy: 1000000
+        sell: 0
+      - material: SPAWNER
+        name: "&2Creeper Spawner"
+        spawner-type: CREEPER
+        buy: 1000000
+        sell: 0
+      - material: SPAWNER
+        name: "&6Blaze Spawner"
+        spawner-type: BLAZE
+        buy: 1000000
+        sell: 0
+      - material: SPAWNER
+        name: "&bIron Golem Spawner"
+        spawner-type: IRON_GOLEM
+        buy: 1000000
+        sell: 0
+      - material: SPAWNER
+        name: "&dPig Spawner"
+        spawner-type: PIG
+        buy: 1000000
+        sell: 0
+      - material: SPAWNER
+        name: "&fCow Spawner"
+        spawner-type: COW
+        buy: 1000000
+        sell: 0
