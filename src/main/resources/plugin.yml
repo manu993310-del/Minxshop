@@ -1,11 +1,14 @@
 name: MinxShop
-version: 1.0.0
+version: 2.0.0
 main: com.minxsmp.shop.MinxShop
 api-version: '26.3'
 depend: [Vault]
 commands:
   shop:
-    description: Opens the server shop GUI
+    description: Opens the PlumSMP style server shop GUI
     aliases: [store, bazaar]
   sell:
-    description: Opens the sell GUI to sell items
+    description: Opens the Sell GUI to sell items
+    aliases: [sellgui]
+  sellall:
+    description: Sells all sellable items in your inventory
